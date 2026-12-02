@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pearl Tales | حكايات لؤلؤة</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="assets/pearl.svg">
+</head>
+<body>
+<header><a class="brand" href="#home"><img src="assets/logo.png" alt="Pearl Tales"><span>Pearl Tales<small>حكايات لؤلؤة</small></span></a><button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#story" data-en="Our story" data-ar="حكايتنا">Our story</a><a href="#moments" data-en="Moments" data-ar="ملامح البحرين">Moments</a><a href="#pages" data-en="Storybook" data-ar="كتاب الحكايات">Storybook</a><a href="#studio" data-en="Studio" data-ar="استوديو التلوين">Studio</a><a href="#memory" data-en="Memory box" data-ar="صندوق الذكريات">Memory box</a><a href="#album" data-en="Album" data-ar="الألبوم">Album</a><a href="#quiz" data-en="Quiz" data-ar="اختبار">Quiz</a>
+</nav><button id="lang">العربية</button><span id="count" aria-live="polite">◉ 0/6</span>
+</header>
+<div id="readingProgress" aria-hidden="true">
+</div>
+<main>
+<section id="home" class="hero">
+<div class="hero-copy"><p class="eyebrow">BAHRAIN • ART • MEMORY</p><h1 data-en="Every memory holds a pearl." data-ar="في كل ذكرى لؤلؤة">Every memory holds a pearl.</h1><p data-en="A quiet journey through the familiar details of Bahrain, told in illustrations, colour and little discoveries." data-ar="رحلة هادئة بين تفاصيل البحرين المألوفة، نحكيها بالرسومات والألوان والاكتشافات الصغيرة.">A quiet journey through the familiar details of Bahrain, told in illustrations, colour and little discoveries.</p><button id="letter" class="primary" data-en="Open your letter" data-ar="افتح رسالتك">Open your letter</button><p class="hint" data-en="Six little pearls await your discovery." data-ar="ست لآلئ صغيرة بانتظارك.">Six little pearls await your discovery.</p>
+</div>
+<div class="hero-art"><img src="assets/sticker-2.png" alt="Vintage illustration of a dhow near a Bahraini fort">
+</div>
+</section>
+<div class="chapter-strip"><span>✦</span><a href="#moments" data-en="Explore the island" data-ar="استكشف البحرين">Explore the island</a><span>✧</span><a href="#studio" data-en="Make a memory" data-ar="لوّن ذكرى">Make a memory</a><span>✧</span><a href="#quiz" data-en="Test your knowledge" data-ar="اختبر معرفتك">Test your knowledge</a><span>✦</span>
+</div>
+<section id="story" class="paper">
+<div class="sectionhead"><span>01 / THE STORY</span><h2 data-en="A book of familiar things" data-ar="كتاب من تفاصيل نعرفها">A book of familiar things</h2>
+</div>
+<div class="split"><img class="photo" src="assets/sticker-1.png" alt="Illustrated traditional doorway">
+<div><p data-en="Pearl Tales is a colouring book inspired by Bahrain: twenty illustrated pages celebrating familiar places, everyday moments and memories. This digital companion invites you to slow down, explore and create." data-ar="حكايات لؤلؤة كتاب تلوين مستوحى من البحرين، يضم عشرين صفحة مصورة تحتفي بالأماكن المألوفة واللحظات اليومية والذكريات. هذه التجربة الرقمية دعوة للتأمل والاكتشاف والإبداع.">Pearl Tales is a colouring book inspired by Bahrain: twenty illustrated pages celebrating familiar places, everyday moments and memories. This digital companion invites you to slow down, explore and create.</p><a href="#pages" data-en="Turn the page →" data-ar="اقلب الصفحة ←">Turn the page →</a>
+</div>
+</div><button class="pearl" data-pearl="story" aria-label="Collect pearl">◉</button>
+</section>
+<section id="moments" class="olive">
+<div class="sectionhead"><span>02 / BAHRAINI MOMENTS</span><h2 data-en="Small things, lasting memories" data-ar="تفاصيل صغيرة وذكريات باقية">Small things, lasting memories</h2>
+</div>
+<div id="momentsGrid" class="tiles">
+</div><button class="pearl" data-pearl="moments" aria-label="Collect pearl">◉</button>
+</section>
+<section id="pages" class="paper">
+<div class="sectionhead"><span>03 / BEHIND THE PAGES</span><h2 data-en="The digital storybook" data-ar="كتاب الحكايات الرقمي">The digital storybook</h2>
+</div>
+<div class="book"><img id="pageImage" alt="Vintage heritage illustration">
+<div><span id="pageNumber"></span><h3 id="pageTitle"></h3><p id="pageText"></p>
+<div class="controls"><button id="prev" aria-label="Previous page">←</button><button id="next" aria-label="Next page">→</button>
+</div>
+</div>
+</div><button class="pearl" data-pearl="pages" aria-label="Collect pearl">◉</button>
+</section>
+<section id="studio" class="brown">
+<div class="sectionhead"><span>04 / COLOURING STUDIO</span><h2 data-en="From lines to colours" data-ar="من الخطوط إلى الألوان">From lines to colours</h2><p data-en="Choose a colour and paint with your mouse or finger." data-ar="اختر لوناً ولوّن باستخدام الفأرة أو إصبعك.">Choose a colour and paint with your mouse or finger.</p>
+</div>
+<div class="studio">
+<div class="artboard">
+<div class="artboard-label" data-en="PLATE 01 · FROM THE ORIGINAL BOOK" data-ar="اللوحة ٠١ · من الكتاب الأصلي">PLATE 01 · FROM THE ORIGINAL BOOK</div>
+<div id="drawing">
+</div>
+<div id="drawingPreview" hidden><img id="drawingPreviewImage" alt="Saved colouring preview"><a id="drawingDownload" class="primary" download="Pearl-Tales-Colouring.png" data-en="Download PNG" data-ar="تحميل الصورة">Download PNG</a><p data-en="On iPhone or iPad, touch and hold the preview to save it if needed." data-ar="على الآيفون أو الآيباد، اضغط مطولاً على الصورة لحفظها عند الحاجة.">On iPhone or iPad, touch and hold the preview to save it if needed.</p>
+</div>
+</div>
+<div>
+<div id="palette" class="palette">
+</div>
+<div class="controls"><button id="eraser" aria-pressed="false" data-en="Eraser" data-ar="ممحاة">Eraser</button><label class="custom-colour"><span data-en="Custom colour" data-ar="لون مخصص">Custom colour</span><input id="customColor" type="color" value="#512322"></label>
+</div><p data-en="Jamal Showaiter Sweets · Book illustration" data-ar="حلويات جمال شويطر · رسمة من الكتاب">Jamal Showaiter Sweets · Book illustration</p><label for="brush" data-en="Brush size" data-ar="حجم الفرشاة">Brush size</label><input id="brush" type="range" min="4" max="90" value="28">
+<div class="controls"><button id="undo" data-en="Undo" data-ar="تراجع">Undo</button><button id="reset" data-en="Reset" data-ar="إعادة">Reset</button><button id="save" data-en="Save PNG" data-ar="حفظ الصورة">Save PNG</button>
+</div><small data-en="Original book illustration supplied by Pearl Tales." data-ar="رسمة من الكتاب مقدمة من حكايات لؤلؤة.">Original book illustration supplied by Pearl Tales.</small>
+</div>
+</div><button class="pearl" data-pearl="studio" aria-label="Collect pearl">◉</button>
+</section>
+<section id="memory" class="paper">
+<div class="sectionhead"><span>05 / MEMORY BOX</span><h2 data-en="Open a little memory" data-ar="افتح ذكرى صغيرة">Open a little memory</h2>
+</div>
+<div id="memoryGrid" class="tiles">
+</div><p id="memoryText" class="memorytext" aria-live="polite"></p><button class="pearl" data-pearl="memory" aria-label="Collect pearl">◉</button>
+</section>
+<section id="quiz" class="olive">
+<div class="sectionhead"><span>06 / HERITAGE QUIZ</span><h2 data-en="How well do you remember?" data-ar="كم تعرف عن حكاياتنا؟">How well do you remember?</h2>
+</div>
+<div id="quizBox" class="quiz" aria-live="polite">
+</div><button class="pearl" data-pearl="quiz" aria-label="Collect pearl">◉</button>
+</section>
+<section id="album" class="paper">
+<div class="sectionhead"><span>07 / THE COLLECTOR'S ALBUM</span><h2 data-en="Your island, your collection" data-ar="جزيرتك، مجموعتك">Your island, your collection</h2><p data-en="Collect illustrated keepsakes and build your own little archive. Tap each sticker to add or remove it." data-ar="اجمع التذكارات المصورة لتكوين أرشيفك الخاص. اضغط على الملصق لإضافته أو إزالته.">Collect illustrated keepsakes and build your own little archive. Tap each sticker to add or remove it.</p>
+</div>
+<div id="albumGrid" class="album-grid">
+</div><p id="albumStatus" aria-live="polite"></p><button id="albumSave" class="primary" data-en="Save my collection" data-ar="حفظ مجموعتي">Save my collection</button><p id="albumExportStatus" role="status"></p>
+<div id="albumPreview" hidden><img id="albumPreviewImage" alt="Collection preview" style="max-width:100%;width:480px;display:block;margin:1rem auto"><a id="albumDownload" class="primary" download="Pearl-Tales-Album.png" data-en="Download PNG" data-ar="تحميل الصورة">Download PNG</a>
+</div>
+</section>
+</main>
+<section class="closing"><span>✦</span><h2 data-en="Keep a little piece of Bahrain." data-ar="احتفظ بذكرى صغيرة من البحرين">Keep a little piece of Bahrain.</h2><p data-en="Every visit is another page in your memory book." data-ar="كل زيارة صفحة جديدة في كتاب ذكرياتك.">Every visit is another page in your memory book.</p><a href="#home" data-en="Return to the beginning ↑" data-ar="العودة إلى البداية ↑">Return to the beginning ↑</a>
+</section>
+<footer><img src="assets/logo.png" alt="Pearl Tales"><p>حكايات لؤلؤة · Pearl Tales</p><a href="https://www.instagram.com/pearltales.bh/">@pearltales.bh</a>
+</footer>
+<dialog id="modal"><button id="close" aria-label="Close">×</button><h2 id="modalTitle"></h2><p id="modalText"></p><button id="continue" class="primary" data-en="Continue" data-ar="متابعة">Continue</button>
+</dialog>
+<script src="artwork.js">
+</script>
+<script src="script.js">
+</script>
+</body>
+</html>
